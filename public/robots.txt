@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eden.emtech.cc/sitemap.xml
+Sitemap: https://xn--qoqs44g.work/sitemap.xml
